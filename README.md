@@ -22,12 +22,12 @@ AI Engineer at a semiconductor company by day, indie hacker by night. Building A
 **Recent Posts**
 
 <!-- blog starts -->
+• [GitHub ruleset이 내 PAT을 ..](https://uppinote.dev/blog/github-ruleset-bypass-pat-admin-and-pattern-depth/) - 2026-11-30<br>
 • [Oracle Cloud 무료 A1에 원격 ..](https://uppinote.dev/blog/oracle-cloud-a1-remote-dev-box-tailscale-isolation/) - 2026-11-23<br>
 • [Cloudflare Email Routin..](https://uppinote.dev/blog/cloudflare-email-routing-gmail-send-as-smtp-dmarc/) - 2026-11-16<br>
 • [ITSAppUsesNonExemptEncr..](https://uppinote.dev/blog/app-store-encryption-export-compliance-ear-france-anssi/) - 2026-11-09<br>
 • [cloud-init에서 Tailscale ..](https://uppinote.dev/blog/cloud-init-tailscale-apt-lock-iptables-restore/) - 2026-11-02<br>
-• [맥 IPinside 완전 삭제: 앱·데몬·..](https://uppinote.dev/blog/macos-ipinside-uninstall-interezen-root-ca/) - 2026-10-26<br>
-• [iOS 공유 확장 시트 높이 줄이기: de..](https://uppinote.dev/blog/ios-share-extension-compact-sheet-fullscreen-presentation/) - 2026-10-19
+• [맥 IPinside 완전 삭제: 앱·데몬·..](https://uppinote.dev/blog/macos-ipinside-uninstall-interezen-root-ca/) - 2026-10-26
 <!-- blog ends -->
 
 </td>
