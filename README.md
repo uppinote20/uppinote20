@@ -22,12 +22,12 @@ AI Engineer at a semiconductor company by day, indie hacker by night. Building A
 **Recent Posts**
 
 <!-- blog starts -->
+• [서명된 태그만 배포하게 했는데 뚫렸습니다:..](https://uppinote.dev/blog/signed-tag-deploy-gate-bypass-separate-deploy-repo/) - 2026-12-14<br>
 • [vercel deploy --prebuil..](https://uppinote.dev/blog/vercel-deploy-prebuilt-ensure-project-dependencies-installed/) - 2026-12-07<br>
 • [GitHub ruleset이 내 PAT을 ..](https://uppinote.dev/blog/github-ruleset-bypass-pat-admin-and-pattern-depth/) - 2026-11-30<br>
 • [Oracle Cloud 무료 A1에 원격 ..](https://uppinote.dev/blog/oracle-cloud-a1-remote-dev-box-tailscale-isolation/) - 2026-11-23<br>
 • [Cloudflare Email Routin..](https://uppinote.dev/blog/cloudflare-email-routing-gmail-send-as-smtp-dmarc/) - 2026-11-16<br>
-• [ITSAppUsesNonExemptEncr..](https://uppinote.dev/blog/app-store-encryption-export-compliance-ear-france-anssi/) - 2026-11-09<br>
-• [cloud-init에서 Tailscale ..](https://uppinote.dev/blog/cloud-init-tailscale-apt-lock-iptables-restore/) - 2026-11-02
+• [ITSAppUsesNonExemptEncr..](https://uppinote.dev/blog/app-store-encryption-export-compliance-ear-france-anssi/) - 2026-11-09
 <!-- blog ends -->
 
 </td>
