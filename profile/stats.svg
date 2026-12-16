@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">uppinote's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 636, Total Commits  : 12892, Total PRs: 1627, Total Issues: 1538, Contributed to (last year): 34</desc>
+        <desc id="descId">Total Stars Earned: 636, Total Commits  : 12917, Total PRs: 1632, Total Issues: 1538, Contributed to (last year): 34</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 15.958845893000461;
+        stroke-dashoffset: 15.95875122111539;
       }
     }
   
