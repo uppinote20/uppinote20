@@ -9,7 +9,8 @@ AI Engineer at a semiconductor company by day, indie hacker by night. Building A
 **Latest Releases**
 
 <!-- releases starts -->
-• [claude-dashboard v1.41.0](https://github.com/uppinote20/claude-dashboard/releases/tag/v1.41.0) - 2026-12-25<br>
+• [claude-dashboard v1.41.1](https://github.com/uppinote20/claude-dashboard/releases/tag/v1.41.1) - 2026-12-26<br>
+• [release-notes v1.2.0](https://github.com/uppinote20/release-notes/releases/tag/v1.2.0) - 2026-12-26<br>
 • [ghost-mcp v1.4.3](https://github.com/uppinote20/ghost-mcp/releases/tag/v1.4.3) - 2026-12-24<br>
 • [obsidian-auto-note-importer 1.3.2](https://github.com/uppinote20/obsidian-auto-note-importer/releases/tag/1.3.2) - 2026-12-18<br>
 • [claude-pets v0.3.0](https://github.com/uppinote20/claude-pets/releases/tag/v0.3.0) - 2026-10-04<br>
